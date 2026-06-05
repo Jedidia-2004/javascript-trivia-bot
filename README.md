@@ -1,0 +1,1 @@
+A simple JavaScript trivia console bot built as part of the freeCodeCamp JavaScript Certification.
